@@ -15,7 +15,7 @@ Kommandozeile.
 - **Retten**: kopiert Dateien mit Namen und Ordnerstruktur, auch gelöschte; liest nur.
 - **Reparieren**: behebt Fehler nur nach ausdrücklicher Bestätigung, mit Rückgängig-Datei.
 - **Abbild**: Image der Quelle erstellen, mit Mapdatei, fortsetzbar.
-- **RAID** als Quelle (Linux-md 0/1/4/5/6/10/linear, automatisch, geraten oder von Hand).
+- **RAID (KOMPLETT UNGETESTET)** als Quelle (Linux-md 0/1/4/5/6/10/linear, automatisch, geraten oder von Hand).
 - **Rohdateisuche** ohne Dateisystem, TestDisk-artige Übersicht, Datenträger-Art und SMART.
 
 ## Voraussetzungen
