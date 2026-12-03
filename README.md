@@ -1,0 +1,38 @@
+# NTFS-Rettung
+
+Analyse, Dateirettung und Reparatur für **NTFS, FAT12/16/32, exFAT und ext2/3/4**.
+Läuft unter Linux (auch Live-Systeme) und Windows, mit grafischer Oberfläche oder als
+Kommandozeile.
+
+> ⚠️ **Nutzung auf eigene Gefahr.** Reparaturen schreiben auf den Datenträger und können
+> Daten zerstören. Arbeite möglichst mit einem Image und lege vorher eine Sicherung an.
+> Der Code wurde großteils mit KI-Unterstützung erstellt. Siehe
+> [HAFTUNGSAUSSCHLUSS.md](HAFTUNGSAUSSCHLUSS.md).
+
+## Funktionen
+
+- **Analyse**: findet Partitionen (auch verlorene) und Fehler im Dateisystem; liest nur.
+- **Retten**: kopiert Dateien mit Namen und Ordnerstruktur, auch gelöschte; liest nur.
+- **Reparieren**: behebt Fehler nur nach ausdrücklicher Bestätigung, mit Rückgängig-Datei.
+- **Abbild**: Image der Quelle erstellen, mit Mapdatei, fortsetzbar.
+- **RAID** als Quelle (Linux-md 0/1/4/5/6/10/linear, automatisch, geraten oder von Hand).
+- **Rohdateisuche** ohne Dateisystem, TestDisk-artige Übersicht, Datenträger-Art und SMART.
+
+## Voraussetzungen
+
+- Python 3 (nur die Standardbibliothek)
+- Optional: [Pillow](https://python-pillow.org) für die Bildvorschau
+
+## Start
+
+```sh
+python3 ntfsrettung.py            # Oberfläche
+python3 ntfsrettung.py --help     # Kommandozeile
+```
+
+Für den Zugriff auf echte Datenträger sind Administrator- bzw. root-Rechte nötig.
+Image-Dateien gehen ohne.
+
+## Lizenz
+
+[MIT](LICENSE)
