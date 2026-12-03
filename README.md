@@ -35,4 +35,4 @@ Image-Dateien gehen ohne.
 
 ## Lizenz
 
-[MIT](LICENSE)
+[MIT](LICENSE) – deutsche Übersetzung: [LIZENZ-DE.md](LIZENZ-DE.md)
