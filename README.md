@@ -1,14 +1,18 @@
 # NTFS-Rettung
 
+> [!CAUTION]
+> ## 🛑 SO GUT WIE UNGETESTET – NUTZUNG AUF EIGENE GEFAHR
+>
+> Das Programm wurde nur stichprobenartig an wenigen kleinen, künstlichen Testimages
+> ausprobiert, kaum an echten Datenträgern. Es kann Fehler enthalten, die zu
+> **Datenverlust** führen. **Reparaturen schreiben auf den Datenträger** und können Daten
+> unwiederbringlich zerstören. Arbeite nur mit einem Image und lege vorher eine Sicherung an.
+> Der Code wurde großteils mit KI-Unterstützung erstellt.
+> Siehe [HAFTUNGSAUSSCHLUSS.md](HAFTUNGSAUSSCHLUSS.md).
+
 Analyse, Dateirettung und Reparatur für **NTFS, FAT12/16/32, exFAT und ext2/3/4**.
 Läuft unter Linux (auch Live-Systeme) und Windows, mit grafischer Oberfläche oder als
 Kommandozeile.
-
-> ⚠️ **Nutzung auf eigene Gefahr.** Reparaturen schreiben auf den Datenträger und können
-> Daten zerstören. Arbeite möglichst mit einem Image und lege vorher eine Sicherung an.
-> **Das Programm ist so gut wie ungetestet** (nur Stichproben an kleinen Testimages).
-> Der Code wurde großteils mit KI-Unterstützung erstellt. Siehe
-> [HAFTUNGSAUSSCHLUSS.md](HAFTUNGSAUSSCHLUSS.md).
 
 ## Analyse und Retten sind keine Reparatur
 
