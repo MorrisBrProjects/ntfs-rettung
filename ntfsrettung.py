@@ -7403,6 +7403,17 @@ def write_out(path, chunks, mtime=None):
         return f"Fehler beim Schreiben: {ex}"
 
 
+def make_dir(path):
+    """Legt einen Ordner an (auch leer). Gibt Fehlertext oder '' zurueck; volles Ziel -> DiskFull."""
+    try:
+        os.makedirs(long_path(path), exist_ok=True)
+        return ""
+    except OSError as ex:
+        if ex.errno == errno.ENOSPC:
+            raise DiskFull("Das Ziel ist voll - Rettung angehalten. Bitte ein Ziel mit mehr Platz waehlen.")
+        return str(ex)
+
+
 def read_clusters(img, clus_off, cs, cl, size, acc=None):
     """Inhalt der Cluster cl (hoechstens size Byte) in Stuecken: aufeinanderfolgende Cluster werden zusammen
     gelesen, je Aufruf hoechstens CHUNK Byte. acc (Liste [zahl]): zaehlt die dabei unlesbaren Bytes
@@ -7551,6 +7562,10 @@ def fat_rescue(img, part, log, outdir, deleted=False, winsafe=True, only=None, l
             if attr & 0x10:
                 if listing:
                     rows.append((r + "/", 0, d, "", None, None, "", None))
+                if not listing:
+                    err = make_dir(os.path.join(outdir, *r.split("/")))
+                    if err:
+                        log(f"  Ordner {r} nicht anlegbar: {err}")
                 if start and (not d or fv.is_free(start)) and fv.is_dir_cluster(start):
                     walk(start, r + "/", d)
                 continue
@@ -7785,6 +7800,10 @@ def exfat_rescue(img, part, log, outdir, deleted=False, winsafe=True, only=None,
             if isdir:
                 if listing:
                     rows.append((r + "/", 0, d, "", None, None, "", None))
+                if not listing:
+                    err = make_dir(os.path.join(outdir, *r.split("/")))
+                    if err:
+                        log(f"  Ordner {r} nicht anlegbar: {err}")
                 if f0 and (not d or all(xv.is_free(c) for c in xv.clusters(f0, dsize, True))):
                     walk(f0, nf if not d else True, dsize, r + "/", d)
                 continue
@@ -8129,6 +8148,10 @@ def ext_rescue(img, part, log, outdir, deleted=False, winsafe=True, only=None, l
             if (mode & 0xF000) == 0x4000:
                 if listing:
                     rows.append((r + "/", 0, d, "", None, None, "", None))
+                if not listing:
+                    err = make_dir(os.path.join(outdir, *r.split("/")))
+                    if err:
+                        log(f"  Ordner {r} nicht anlegbar: {err}")
                 if not dele or u32(i2, 0x14):
                     walk(inum2, r + "/", d)
                 continue
