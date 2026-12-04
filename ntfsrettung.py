@@ -6,9 +6,9 @@
 # EN: Licensed under the MIT License (see LICENSE). Free of charge, WITHOUT ANY WARRANTY.
 #     Use at your own responsibility and risk. Repair functions write to the storage
 #     device and can destroy data - work only on a copy (image) and make a backup first.
-#     Large parts of the code were created with the help of AI. The software has been
-#     tested, but not fully and not for every scenario; it may contain errors that can
-#     lead to data loss or damage. Analysis and recovery only read; repair writes to the
+#     Large parts of the code were created with the help of AI. The software is
+#     PRACTICALLY UNTESTED (only spot checks on small test images); it may contain errors
+#     that can lead to data loss or damage. Analysis and recovery only read; repair writes to the
 #     device. Liability within the statutory provisions, otherwise excluded to the extent
 #     permitted by law. See HAFTUNGSAUSSCHLUSS.md.
 #
@@ -16,7 +16,7 @@
 #     eigene Verantwortung und eigenes Risiko. Reparaturfunktionen schreiben auf den
 #     Datentraeger und koennen Daten zerstoeren - nur mit einer Kopie (Image) arbeiten und
 #     vorher sichern. Grosse Teile des Codes wurden mit KI-Unterstuetzung erstellt. Die
-#     Software wurde getestet, aber nicht im vollen Umfang und nicht fuer jedes Szenario;
+#     Software ist SO GUT WIE UNGETESTET (nur Stichproben an kleinen Testimages);
 #     es koennen Fehler enthalten sein, die zu Datenverlust oder Schaeden fuehren. Analyse
 #     und Retten lesen nur; Reparieren schreibt auf den Datentraeger. Haftung im Rahmen der
 #     gesetzlichen Vorschriften, im Uebrigen ausgeschlossen, soweit gesetzlich zulaessig.

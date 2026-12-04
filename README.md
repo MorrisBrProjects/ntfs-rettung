@@ -6,6 +6,7 @@ Kommandozeile.
 
 > ⚠️ **Nutzung auf eigene Gefahr.** Reparaturen schreiben auf den Datenträger und können
 > Daten zerstören. Arbeite möglichst mit einem Image und lege vorher eine Sicherung an.
+> **Das Programm ist so gut wie ungetestet** (nur Stichproben an kleinen Testimages).
 > Der Code wurde großteils mit KI-Unterstützung erstellt. Siehe
 > [HAFTUNGSAUSSCHLUSS.md](HAFTUNGSAUSSCHLUSS.md).
 

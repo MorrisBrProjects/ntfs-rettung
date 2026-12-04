@@ -8,8 +8,10 @@ Verfügung gestellt. Es gelten die Bedingungen der beiliegenden MIT-Lizenz (Date
 
 ### 2. KI-gestützte Entwicklung
 Große Teile des Programmcodes wurden mit Hilfe von KI-Werkzeugen erstellt und übersetzt.
-Die Software wurde getestet, aber nicht im vollen Umfang und nicht für jedes mögliche
-Szenario (jede Hardware, jeden Schadensfall, jede Dateisystem-Variante). Sie wurde auch
+**Die Software ist so gut wie ungetestet.** Sie wurde nur stichprobenartig ausprobiert,
+überwiegend an wenigen kleinen, künstlich erzeugten Testimages, kaum an echten
+Datenträgern und nicht für die meisten realen Szenarien (Hardware, Schadensfälle,
+Dateisystem-Varianten). Einzelne Funktionen, z. B. RAID, sind vollständig ungetestet. Sie wurde auch
 nicht in jedem Detail von Fachleuten geprüft. Sie kann Fehler enthalten, auch
 schwerwiegende, die zu Datenverlust oder zu Schäden an Daten, Datenträgern oder Hardware
 führen können.
@@ -65,8 +67,10 @@ source. The terms of the enclosed MIT License (file LICENSE) apply.
 
 ### 2. AI-assisted development
 Large parts of the program code were created and translated with the help of AI tools.
-The software has been tested, but not to its full extent and not for every possible
-scenario (every piece of hardware, every type of damage, every file system variant). Nor
+**The software is practically untested.** It has only been tried out on a spot-check
+basis, mostly on a few small, artificially created test images, hardly on real storage
+devices and not for most real-world scenarios (hardware, types of damage, file system
+variants). Some functions, e.g. RAID, are completely untested. Nor
 has it been reviewed in every detail by experts. It may contain errors, including serious
 ones, that can lead to data loss or to damage to data, storage devices or hardware.
 
