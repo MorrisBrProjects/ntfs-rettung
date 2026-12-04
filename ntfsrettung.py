@@ -8,17 +8,19 @@
 #     device and can destroy data - work only on a copy (image) and make a backup first.
 #     Large parts of the code were created with the help of AI. The software has been
 #     tested, but not fully and not for every scenario; it may contain errors that can
-#     lead to data loss or damage. Liability only for intent and gross negligence;
-#     otherwise excluded to the extent permitted by law. See HAFTUNGSAUSSCHLUSS.md.
+#     lead to data loss or damage. Analysis and recovery only read; repair writes to the
+#     device. Liability within the statutory provisions, otherwise excluded to the extent
+#     permitted by law. See HAFTUNGSAUSSCHLUSS.md.
 #
 # DE: Lizenz: MIT (siehe LICENSE). Kostenlos, OHNE JEDE GEWAEHRLEISTUNG. Nutzung auf
 #     eigene Verantwortung und eigenes Risiko. Reparaturfunktionen schreiben auf den
 #     Datentraeger und koennen Daten zerstoeren - nur mit einer Kopie (Image) arbeiten und
 #     vorher sichern. Grosse Teile des Codes wurden mit KI-Unterstuetzung erstellt. Die
 #     Software wurde getestet, aber nicht im vollen Umfang und nicht fuer jedes Szenario;
-#     es koennen Fehler enthalten sein, die zu Datenverlust oder Schaeden fuehren. Haftung
-#     nur fuer Vorsatz und grobe Fahrlaessigkeit; im Uebrigen ausgeschlossen, soweit
-#     gesetzlich zulaessig. Siehe HAFTUNGSAUSSCHLUSS.md.
+#     es koennen Fehler enthalten sein, die zu Datenverlust oder Schaeden fuehren. Analyse
+#     und Retten lesen nur; Reparieren schreibt auf den Datentraeger. Haftung im Rahmen der
+#     gesetzlichen Vorschriften, im Uebrigen ausgeschlossen, soweit gesetzlich zulaessig.
+#     Siehe HAFTUNGSAUSSCHLUSS.md.
 """
 ntfsrettung.py - Analyse, Dateirettung und Reparatur fuer NTFS, FAT12/16/32, exFAT und ext2/3/4.
 Dazu: RAID-Verbuende als Quelle (raid:auto:A,B,C - Linux-md 0/1/4/5/6/10/linear, sonst raid:raten: oder von Hand),

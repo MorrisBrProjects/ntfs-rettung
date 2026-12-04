@@ -9,6 +9,15 @@ Kommandozeile.
 > Der Code wurde großteils mit KI-Unterstützung erstellt. Siehe
 > [HAFTUNGSAUSSCHLUSS.md](HAFTUNGSAUSSCHLUSS.md).
 
+## Analyse und Retten sind keine Reparatur
+
+- **Analyse** und **Retten** lesen nur. Am Datenträger wird nichts verändert, gerettete
+  Dateien landen auf einem anderen Ziel.
+- **Reparieren** schreibt direkt auf den Datenträger und kann Daten unwiederbringlich
+  zerstören, auch trotz Rückgängig-Datei, etwa bei defekter Hardware.
+- Reihenfolge: zuerst ein Image ziehen, dann Dateien retten, erst danach (wenn überhaupt)
+  reparieren, und zwar am Image, nicht am Original.
+
 ## Funktionen
 
 - **Analyse**: findet Partitionen (auch verlorene) und Fehler im Dateisystem; liest nur.
